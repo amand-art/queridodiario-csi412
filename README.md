@@ -4,7 +4,7 @@ Investigação, compreensão, modelagem e evolução experimental de um software
 
 ## Integrantes
 
-* **[Amanda Kathelyn Duarte Fernandes]** (`@[amand-art]`)
+* **Amanda Kathelyn Duarte Fernandes** (`@amand-art`)
 * **[Nome Completo do Integrante 2]** (`@[usuario-github-2]`)
 
 ## Software Analisado
