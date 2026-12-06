@@ -1,10 +1,10 @@
-# queridodiario-csi412# Trabalho Prático — Software Archaeology (CSI412)
+# Trabalho Prático — Software Archaeology (CSI412)
 
 Investigação, compreensão, modelagem e evolução experimental de um software livre existente, desenvolvida para a disciplina **CSI412 – Engenharia de Software I** (UFOP – ICEA/DECSI, 2026/2), ministrada pelo Prof. Igor Muzetti Pereira.
 
 ## Integrantes
 
-* **[Nome Completo do Integrante 1]** (`@[usuario-github-1]`)
+* **[Amanda Kathelyn Duarte Fernandes]** (`@[amand-art]`)
 * **[Nome Completo do Integrante 2]** (`@[usuario-github-2]`)
 
 ## Software Analisado
