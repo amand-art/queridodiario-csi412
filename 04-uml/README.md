@@ -1,23 +1,20 @@
-# 04 — UML e Compreensão do Sistema
-
-> Modelagem baseada no código-fonte real do repositório (`querido_diario_raspadores`), commit `c865658114970927df95ce3baa7ae99e833a2ab4` (10/11/2026).
-
 ## 1. Diagramas Produzidos
 
 ### 1.1 Diagrama de Contexto
-[./diagrama-contexto.png]
+<img src="./diagrama-contexto.png" alt="Diagrama de Contexto" />
 
 ### 1.2 Diagrama de Pacotes
-[./diagrama-pacotes.png]
+<img src="./diagrama-pacotes.png" alt="Diagrama de Pacotes" />
 
 ### 1.3 Diagrama de Classes
-[./diagrama-classes.png]
+<img src="./diagrama-classes.png" alt="Diagrama de Classes" />
 
 ### 1.4 Diagrama de Atividades
-[./diagrama-atividades.png]
+<img src="./diagrama-atividades.png" alt="Diagrama de Atividades" />
 
 ### 1.5 Diagrama de Sequência
-[./diagrama-sequencia.png]
+<img src="./diagrama-sequencia.png" alt="Diagrama de Sequência" />
+
 
 ## 2. Correspondências entre Diagramas e Código Real
 
