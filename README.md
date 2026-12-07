@@ -34,5 +34,7 @@ Pré-requisitos: Python e gerenciador `uv` instalados.
 
 1. Acesse o diretório dos raspadores e sincronize as dependências:
    ```bash
-   cd querido_diario_raspadores
+   git clone https://github.com/amand-art/querido-diario.git
+   cd querido-diario/querido_diario_raspadores
    uv sync
+   uv run pytest tests/test_extensions.py
